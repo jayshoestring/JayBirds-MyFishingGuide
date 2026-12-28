@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support and troubleshooting
+    url: https://github.com/jayshoestring/JayBirds-MyFishingGuide/blob/main/SUPPORT.md
+    about: Get help and learn how to collect a log.
+  - name: Thunderstore downloads
+    url: https://thunderstore.io/c/valheim/p/Jaybirds/MyFishingGuide/
+    about: Download the mod and check the latest version.
